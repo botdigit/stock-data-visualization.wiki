@@ -1,0 +1,1 @@
+This project was created to be submitted as minor project in  7th semester of B.tech(IT) to the department of information technology Himachal pradesh university (UIIT). the project is completely under GNU general public licence and open sourced for any non-commercial use, commercial use are also allowed only in case it is not generating any profit to any organization
