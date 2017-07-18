@@ -1,6 +1,6 @@
 ###  Welcome to the stock-data-visualization wiki!
 ***                                                                                                                      
-**Note : Due to shutdown of "yahoo chart API" by Yahoo Finance this program is not working , we are constantly working to resolve the issue and it will be resolved by august end**
+**Note : Due to shutdown of "yahoo chart API" by Yahoo Finance this program is not working , we are constantly working to resolve the issue and it will be resolved by august end . you can still work with the machine learning program since it work on the data sets archived from  https://www.Quandl.com/**
 ***
 
 The main objective of this program is to create a visualization of stock market data data and the main source of raw stock market data that we use here is "yahoo chart API". Our main focus in this program is to visualize three entites , that are MACD, Stock price and volume, RSI as shown below in the image
